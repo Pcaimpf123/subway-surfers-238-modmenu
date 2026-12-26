@@ -1,0 +1,10 @@
+obj/
+libs/
+*.o
+*.so
+*.a
+*.apk
+.idea/
+*.iml
+.gradle/
+build/
